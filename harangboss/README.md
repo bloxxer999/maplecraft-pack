@@ -1,8 +1,8 @@
 # HarangBoss 보스전 리소스팩
 
-정경호 보스전 전용 리소스팩이에요. 보스전이 시작될 때만 참가자에게 보내지고, 끝나면 자동으로 빠져요.
+HarangBoss 서버 리소스팩이에요. 서버에 접속하면 자동으로(필수) 받아져요.
 
-- 최신 파일: `harangboss/jkh-pack-f7c37afb.zip` (SHA-1 `f7c37afb8454a1c0f607ade567673bd71f3925d9`)
-- 다운로드 주소: https://raw.githubusercontent.com/bloxxer999/maplecraft-pack/main/harangboss/jkh-pack-f7c37afb.zip
-- 들어있는 것: 정경호 로고, 벽꽝 금 효과, 붉은 화면 테두리, 보스바, 효과음 11종, 페이즈별 배경음악 3곡 + 엔딩
+- 최신 파일: `harangboss/jkh-pack-3252870c.zip` (SHA-1 `3252870c70e8c7ed58671ca37575b4d347123c18`)
+- 다운로드 주소: https://raw.githubusercontent.com/bloxxer999/maplecraft-pack/main/harangboss/jkh-pack-3252870c.zip
+- 들어있는 것: 정경호 로고, 벽꽝 금 효과, 붉은 화면 테두리, 정경호 전용 보스바(핑크 보스바를 투명하게 쓰고 글꼴로 그림), 효과음 11종, 페이즈별 배경음악 3곡 + 엔딩
 - 플러그인이 파일 지문(SHA-1)을 확인하므로, 리소스팩을 바꾸면 플러그인도 같은 파일로 다시 빌드해야 해요.
